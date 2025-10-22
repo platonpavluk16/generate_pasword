@@ -1,0 +1,20 @@
+[
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "generate_random_password",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def generate_random_password(length=12):\n    characters = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()-_=+[]{}|;:',.<>?/\"\n    password = ''.join(random.choice(characters) for _ in range(length))\n    return password\nif __name__ == \"__main__\":\n    password_length = int(input(\"Enter the desired password length: \"))\n    password = generate_random_password(password_length)\n    print(f\"Generated Password: {password}\")",
+        "detail": "main",
+        "documentation": {}
+    }
+]
